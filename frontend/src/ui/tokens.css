@@ -1,0 +1,112 @@
+/*
+ * HalVizyon Design Tokens
+ * Three-layer architecture: Primitive -> Semantic -> Component
+ * Direction: Warm archival paper, carbon ink, sharp 1px architectural hairlines,
+ * restrained Aegean navy data accent, semantic signals used strictly for actions.
+ */
+
+:root {
+  /* === 1. Primitive Palette === */
+  --raw-paper-50: #fcfbf8;
+  --raw-paper-100: #f5f2eb;
+  --raw-paper-200: #ede9df;
+  --raw-paper-300: #e5e0d5;
+  --raw-paper-400: #d8d3c8;
+  --raw-paper-500: #ccc7ba;
+
+  --raw-ink-950: #141413;
+  --raw-ink-800: #2b2a27;
+  --raw-ink-600: #46443f;
+  --raw-ink-500: #54514b;
+  --raw-ink-400: #6e6a61;
+
+  --raw-navy-900: #132846;
+  --raw-navy-800: #1b365d;
+  --raw-navy-100: #e6ecf2;
+  --raw-navy-50: #f0f4f8;
+
+  --raw-forest-800: #14532d;
+  --raw-forest-200: #9ac0a6;
+  --raw-forest-100: #e3efe7;
+
+  --raw-brick-800: #8a2c17;
+  --raw-brick-200: #d8aba0;
+  --raw-brick-100: #f5e6e2;
+
+  /* === 1b. Primitive Typography & Scales === */
+  --font-serif: "Newsreader", Georgia, "Times New Roman", serif;
+  --font-sans: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", "Cascadia Mono", Consolas, monospace;
+
+  --text-xs: 11px;
+  --text-sm: 12px;
+  --text-base: 13px;
+  --text-md: 14px;
+  --text-lg: 17px;
+  --text-xl: 22px;
+  --text-2xl: 28px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  --radius-none: 0px;
+  --radius-xs: 2px;
+  --radius-sm: 3px;
+
+  /* === 2. Semantic Tokens === */
+  --bg-canvas: var(--raw-paper-100);
+  --bg-sheet: var(--raw-paper-50);
+  --bg-subtle: var(--raw-paper-200);
+  --bg-hover: #efeae0;
+  --bg-selected: var(--raw-navy-100);
+
+  --ink-primary: var(--raw-ink-950);
+  --ink-secondary: var(--raw-ink-600);
+  --ink-muted: var(--raw-ink-400);
+
+  --rule-hairline: var(--raw-paper-400);
+  --rule-chart-grid: var(--raw-paper-300);
+  --rule-strong: var(--raw-ink-950);
+
+  --accent-primary: var(--raw-navy-800);
+  --accent-primary-hover: var(--raw-navy-900);
+  --accent-tint: var(--raw-navy-50);
+
+  /* Strict semantic signals (only for AL / BEKLE / NÖTR and signed deltas) */
+  --sig-buy-fg: var(--raw-forest-800);
+  --sig-buy-bg: var(--raw-forest-100);
+  --sig-buy-border: var(--raw-forest-200);
+
+  --sig-wait-fg: var(--raw-brick-800);
+  --sig-wait-bg: var(--raw-brick-100);
+  --sig-wait-border: var(--raw-brick-200);
+
+  --sig-neu-fg: var(--raw-ink-500);
+  --sig-neu-bg: var(--raw-paper-200);
+  --sig-neu-border: var(--raw-paper-500);
+
+  /* Focus ring (WCAG >= 3:1 contrast) */
+  --focus-ring: 2px solid var(--accent-primary);
+  --focus-offset: 2px;
+
+  /* Transitions */
+  --ease-fast: 140ms ease;
+
+  /* === 3. Component Tokens === */
+  --masthead-bg: var(--bg-sheet);
+  --masthead-border: var(--rule-strong);
+  --watchlist-width: 376px;
+  --row-selected-bar: var(--accent-primary);
+  --btn-bg: var(--bg-sheet);
+  --btn-border: var(--rule-hairline);
+  --btn-hover-bg: var(--bg-subtle);
+  --input-bg: #ffffff;
+  --input-border: var(--raw-paper-500);
+  --table-head-bg: var(--bg-subtle);
+  --table-highlight-bg: var(--raw-navy-50);
+}

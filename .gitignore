@@ -1,0 +1,36 @@
+# Heavy / raw / derived local data (keep only slim serving window)
+data/*
+!data/serving_window.parquet
+data/raw/
+data/processed/
+data/macro/
+
+# Python virtual environments & caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Local editor / agent workspace metadata
+.agents/
+.vscode/
+.idea/
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
